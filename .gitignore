@@ -1,0 +1,23 @@
+# Secretos y credenciales Cloud
+credentials/
+*.json
+!dbt_macro/target/*.json
+.env
+
+# Datos locales y entornos Python
+data/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs y artefactos de Airflow / dbt
+logs/
+*.log
+dbt_macro/target/
+dbt_macro/dbt_packages/
+dbt_macro/logs/
+data/*.csv
+
+# Archivos basura del sistema operativo
+.DS_Store
+Thumbs.db

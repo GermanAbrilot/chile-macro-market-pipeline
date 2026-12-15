@@ -1,0 +1,9 @@
+dbt-core==1.8.7
+dbt-bigquery==1.8.2
+google-cloud-bigquery==3.25.0
+pandas==2.2.2
+pyarrow==17.0.0
+requests==2.32.3
+yfinance==0.2.43
+tenacity==9.0.0
+psycopg2-binary==2.9.9
